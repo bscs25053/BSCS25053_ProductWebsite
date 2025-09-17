@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="BSCS25053_style.css"> 
+ 
+  <style>
+    
+    .product-container {
+      display: flex;
+      flex-wrap: wrap;   
+      gap: 20px;         
+      justify-content: center; 
+    }
+
+   
+    .product-card {
+      background-color: white;
+      width: 250px;     
+      padding: 15px;
+      border: 1px solid white;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 6px black(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+ <script src="BSCS25053_script.js"></script>
+
+</div>
+<div class="navbar">
+  <a href="BSCS25053_Home.html">HOME</a>
+  <a href="BSCS25053_Products.html">PRODUCTS</a>
+  <a href="BSCS25053_Contact.html">CONTACT</a>
+  <a href="BSCS25053_Chatbot.html">CHAT BOT</a>
+</div>
+
+  <h2 style="text-align:center; color:red;">Our Product List</h2>
+</div>
+
+
+<div class="product-container">
+
+  <div class="product-card">
+    <img src="BSCS25053_image2.png" alt="Product 1">
+    <h3>Complete winter go outfit</h3>
+    <p><strong>Price:</strong> Rs. 15,000</p>
+    
+    <p id="stock1"style="display:none">In Stock</p>
+    <button onclick="getStock('stock1')">Availibility</button>
+    <p>Warm burgandy color turtle neck with beige pants and brown coat.</p>
+  </div>
+
+  <div class="product-card">
+    <img src="BSCS25053_image3.png" alt="Product 2">
+    <h3>White sweater with black stripes</h3>
+    <p><strong>Price:</strong> Rs. 6,499</p>
+    <!-- <button> Availibilty </button> -->
+    <p id="stock2"style="display:none">Out Stock</p>
+    <button onclick="getStock('stock2')">Availibility</button>
+    <p>Warm cozy white sweater with black stripes on it.</p>
+  </div>
+
+  <div class="product-card">
+    <img src="BSCS25053_image4.png" alt="Product 3">
+    <h3>Long coat</h3>
+    <p><strong>Price:</strong> Rs. 13,000</p>
+   
+    <p id="stock3"style="display:none">In Stock</p>
+    <button onclick="getStock('stock3')">Availibility</button>
+    <p>Beige colour winter long coat made of original suede.</p>
+  </div>
+
+  
+
+  <div class="product-card">
+    <img src="BSCS25053_image5.png" alt="Product 4">
+    <h3>Long coat</h3>
+    <p><strong>Price:</strong> Rs. 14,000</p>
+    
+    <p id="stock4"style="display:none">In Stock</p>
+    <button onclick="getStock('stock4')">Availibility</button>
+    <p>Grey colour coat perfect match for your winter outfits made of original wool.</p>
+  </div>
+
+  <div class="product-card">
+    <img src="BSCS25053_image6.png" alt="Product 5">
+    <h3>White turtle neck and white baggy pants</h3>
+    <p><strong>Price:</strong> Rs. 7,499</p>
+    
+    <p id="stock5"style="display:none">Out Stock</p>
+    <button onclick="getStock('stock5')">Availibility</button>
+    <p>Warm cozy white turtle neck with white pants.</p>
+    
+  </div>
+
+<script src="BSCS25053_script.js"></script>
+</body>
+</html>
